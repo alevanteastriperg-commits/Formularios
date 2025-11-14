@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Internamientos Realizados</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Internamientos Realizados</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="datos_personales.html">Datos Personales</a>
+    <a href="familiares.html">Familiares</a>
+    <a href="condiciones.html">Condiciones</a>
+    <a href="internamientos.html">Internamientos</a>
+    <a href="resumen.html">Resumen</a>
+  </nav>
+
+  <main>
+    <form id="formInternamientos">
+      <label>Fecha de Internamiento:</label>
+      <input type="date" id="fecha"><br>
+
+      <label>Centro Médico:</label>
+      <input type="text" id="centro"><br>
+
+      <label>Diagnóstico:</label>
+      <input type="text" id="diagnostico"><br>
+
+      <label>Duración (días):</label>
+      <input type="number" id="duracion"><br>
+
+      <label>Resultado o seguimiento:</label><br>
+      <textarea id="resultado" rows="3" cols="40"></textarea><br>
+
+      <button type="button" onclick="agregarInternamiento()">Agregar Internamiento</button>
+    </form>
+
+    <ul id="listaInternamientos"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

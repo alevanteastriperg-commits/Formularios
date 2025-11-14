@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Datos Personales</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Datos Personales</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="datos_personales.html">Datos Personales</a>
+    <a href="familiares.html">Familiares</a>
+    <a href="condiciones.html">Condiciones</a>
+    <a href="internamientos.html">Internamientos</a>
+    <a href="resumen.html">Resumen</a>
+  </nav>
+
+  <main>
+    <form id="formDatosPersonales">
+      <label>Nombre:</label>
+      <input type="text" id="nombre" required><br>
+
+      <label>Edad:</label>
+      <input type="number" id="edad" required><br>
+
+      <label>Dirección:</label>
+      <input type="text" id="direccion" required><br>
+
+      <button type="button" onclick="guardarDatosPersonales()">Guardar</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
